@@ -1,0 +1,18 @@
+﻿[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild*/
+[Bb]uilds/
+[Ll]ogs/
+[Bb]in/
+[Ii]pdb/
+UserSettings/
+MemoryCaptures/
+*.csproj
+*.sln
+*.user
+*.unitypackage
+# Rider/VS Code/etc
+.vs/
+.idea/
+.vscode/
